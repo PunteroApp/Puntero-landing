@@ -11,4 +11,7 @@ npm run dev
 Las capturas de `src/assets/capturas/` se generan desde el repo de la app (ver
 [CLAUDE.md](CLAUDE.md)).
 
+Se hospeda en Cloudflare (Workers, archivos estáticos): cada cambio en `main` se
+publica solo, con la configuración de `wrangler.jsonc`.
+
 Primera versión por [Enzo Santoni](https://github.com/EnzoSantoni).
