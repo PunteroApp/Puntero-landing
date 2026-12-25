@@ -3,13 +3,15 @@ import Section from "../ui/Section"
 import Telefono from "../ui/Telefono"
 import { showcase } from "../../data/showcase"
 
+const alternados = showcase.filter(s => !s.soloCelular)
+
 export default function Showcase () {
     return (
         <Section id="app">
-            <div className="flex flex-col gap-20 md:gap-28">
-                {showcase.map((s, i) => (
-                    <div key={s.title} className="grid grid-cols-1 gap-8 md:grid-cols-2 md:items-center md:gap-12">
-                        <div className={i % 2 ? "md:order-2" : ""}>
+            <div className="flex flex-col gap-14 md:gap-28">
+                {showcase.map(s => (
+                    <div key={s.title} className={`${s.soloCelular ? "sm:hidden" : ""} grid grid-cols-1 gap-8 md:grid-cols-2 md:items-center md:gap-12`}>
+                        <div className={alternados.indexOf(s) % 2 ? "md:order-2" : ""}>
                             <p className="text-sm font-semibold text-primary">{s.kicker}</p>
                             <h2 className="mt-3 text-3xl md:text-4xl font-extrabold tracking-tight">{s.title}</h2>
                             <p className="mt-4 text-base md:text-lg text-ink-muted">{s.text}</p>

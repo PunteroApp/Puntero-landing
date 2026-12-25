@@ -1,3 +1,4 @@
+import enVivo from "../assets/capturas/en-vivo-oscuro.webp"
 import inicio from "../assets/capturas/inicio-oscuro.webp"
 import partido from "../assets/capturas/partido-oscuro.webp"
 import plata from "../assets/capturas/plata-oscuro.webp"
@@ -16,6 +17,16 @@ export const showcase = [
         ],
         image: inicio,
         alt: "Inicio de un grupo: próximo partido con cuenta regresiva, anotados y los números del jugador.",
+    },
+    {
+        // En el celular la portada muestra un solo teléfono: el en vivo va acá.
+        soloCelular: true,
+        kicker: "En vivo",
+        title: "Los goles, en el momento",
+        text: "Se cargan desde la cancha y el que no fue sigue el partido por el link.",
+        points: ["Marcador y minuto a minuto", "Funciona aunque se corte la señal"],
+        image: enVivo,
+        alt: "Partido en vivo: marcador 2 a 1, minuto a minuto de los goles y los jugadores en la cancha.",
     },
     {
         kicker: "Después del partido",

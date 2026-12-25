@@ -14,10 +14,10 @@ export default function Footer () {
                     </div>
                     <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink-muted">
                         {links.map(l => {
-                            return <a className="hover:text-ink transition-colors" href={l.href} key={l.href}>{l.label}</a>
+                            return <a className="py-1 hover:text-ink transition-colors" href={l.href} key={l.href}>{l.label}</a>
                         })}
-                        <a href="https://app.puntero.com.ar" className="hover:text-ink transition-colors">Entrar</a>
-                        <a href="https://www.instagram.com/puntero.app/" className="hover:text-ink transition-colors">Instagram</a>
+                        <a href="https://app.puntero.com.ar" className="py-1 hover:text-ink transition-colors">Entrar</a>
+                        <a href="https://www.instagram.com/puntero.app/" className="py-1 hover:text-ink transition-colors">Instagram</a>
                     </nav>
                 </div>
             </Container>
