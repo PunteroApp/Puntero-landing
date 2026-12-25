@@ -8,7 +8,7 @@ export default function Faq () {
 
     return (
         <Section id="faq">
-            <SectionTitle kicker="FAQ" title="Preguntas frecuentes" />
+            <SectionTitle title="Preguntas frecuentes" />
 
             <div className="mt-12 md:mt-16 max-w-3xl mx-auto border-t border-line" >
                 {faq.map(f => {

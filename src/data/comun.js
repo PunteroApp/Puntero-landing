@@ -1,6 +1,4 @@
-import { Trophy, Wallet, Medal, Bell, Image, Smartphone } from "lucide-react"
-
-export const titulo = "Organizá tus partidos con amigos."
+import { Trophy, Wallet, Medal, Bell, Image, Smartphone, Star, PartyPopper } from "lucide-react"
 
 export const pasos = [
     { title: "Creá tu grupo", description: "Elegí el deporte y ponele nombre." },
@@ -9,12 +7,14 @@ export const pasos = [
 ]
 
 export const extras = [
+    { icon: Star, title: "La figura", description: "Después del partido, el grupo vota quién la rompió." },
     { icon: Trophy, title: "Torneos", description: "Liga o copa en fútbol; en parejas y a eliminación directa en pádel." },
     { icon: Wallet, title: "La plata", description: "Cuánto pone cada uno y quién falta pagar." },
     { icon: Medal, title: "Récords", description: "Las rachas y las mejores marcas del grupo." },
     { icon: Image, title: "Tarjetas", description: "El resultado en una imagen, para pegar en WhatsApp." },
     { icon: Bell, title: "Avisos", description: "Te enterás cuando se abre la lista para anotarse." },
     { icon: Smartphone, title: "Como una app", description: "La agregás a la pantalla de inicio, sin tienda." },
+    { icon: PartyPopper, title: "Fin de año", description: "En fútbol, los premios del grupo y el resumen de cada uno." },
 ]
 
 export const faq = [

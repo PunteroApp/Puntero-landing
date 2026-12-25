@@ -3,9 +3,13 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), tailwindcss()],
-  // Dos páginas: fútbol en / y pádel en /padel/.
+  // Varias páginas de verdad: fútbol en /, pádel en /padel/, privacidad y la 404.
   appType: 'mpa',
-  build: { rollupOptions: { input: { futbol: 'index.html', padel: 'padel/index.html' } } },
-})
+  build: isSsrBuild ? {} : {
+    rollupOptions: {
+      input: { futbol: 'index.html', padel: 'padel/index.html', privacidad: 'privacidad/index.html', noEncontrada: '404.html' },
+    },
+  },
+}))
