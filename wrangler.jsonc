@@ -1,0 +1,13 @@
+// Hosting en Cloudflare: solo archivos estáticos, sin código de Worker.
+// Cloudflare corre `npm run build` y después `npx wrangler deploy`.
+{
+  "name": "puntero-landing",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./dist",
+    // Una dirección que no existe devuelve 404.html con estado 404.
+    "not_found_handling": "404-page",
+  },
+  // El dominio se conecta solo en cada publicación (crea el DNS y el certificado).
+  "routes": [{ "pattern": "puntero.com.ar", "custom_domain": true }],
+}
