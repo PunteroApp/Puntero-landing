@@ -8,8 +8,15 @@ export const apartados = [
         lista: [
             "De tu cuenta: nombre, email y, si querés, apodo y foto. La contraseña se guarda cifrada de forma que no se puede leer. Si entrás con Google, recibimos de Google tu nombre, email y foto.",
             "De cada grupo: las fichas de los jugadores (nombre y, si alguien los carga, apodo, foto, género y alias o CBU para cobrar), los partidos, goles, resultados, pagos anotados, votos, puntos y estadísticas.",
+            "Si lo dejás al inscribirte a un torneo, tu WhatsApp o teléfono (es opcional). Lo ve quien organiza el torneo.",
             "Si activás los avisos, el identificador que da tu navegador para poder mandártelos.",
             "Cuándo usaste la app por última vez, y los errores técnicos que ocurran.",
+        ],
+    },
+    {
+        titulo: "Qué es obligatorio",
+        parrafos: [
+            "Para crear una cuenta: nombre, email y contraseña (o entrar con Google). Para anotarte sin cuenta: solo tu nombre. Sin esos datos no podemos crear la cuenta ni anotarte. Todo lo demás es opcional. Si un dato está mal, puede que no puedas recuperar tu contraseña o que se te atribuyan partidos que no son tuyos.",
         ],
     },
     {
@@ -55,7 +62,8 @@ export const apartados = [
     {
         titulo: "Tus derechos",
         parrafos: [
-            "La ley 25.326 te da derecho a saber qué datos tuyos tenemos, corregirlos y pedir que se borren. La Agencia de Acceso a la Información Pública es el organismo que controla que se cumpla y recibe las denuncias.",
+            "La ley 25.326 te da derecho a saber qué datos tuyos tenemos, corregirlos y pedir que se borren, escribiéndonos al contacto de abajo. Si pedís ver tus datos, respondemos dentro de los 10 días corridos; podés hacerlo gratis una vez cada seis meses, o antes si tenés un interés legítimo. Si pedís corregirlos o borrarlos, lo hacemos dentro de los 5 días hábiles.",
+            "La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.",
         ],
     },
 ]
