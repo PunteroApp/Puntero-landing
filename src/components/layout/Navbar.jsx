@@ -1,4 +1,5 @@
 import Container from "../ui/Container"
+import Marca from "../ui/Marca"
 import Button from "../ui/Button"
 import { Menu, X } from "lucide-react"
 import { useState } from "react"
@@ -16,7 +17,7 @@ export default function Navbar() {
             <nav>
                 <Container>
                     <div className="flex items-center justify-between h-16">
-                        <span className="text-xl font-bold"><span className="text-primary">Pun</span>tero</span>
+                        <Marca />
                         <div className="hidden md:flex items-center gap-8">
                             {links.map(l => {
                                 return <a className="text-sm text-ink-muted hover:text-ink transition-colors" href={l.href} key={l.href}>{l.label}</a>

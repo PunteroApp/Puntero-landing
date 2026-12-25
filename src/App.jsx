@@ -1,6 +1,7 @@
 import Navbar from "./components/layout/Navbar"
 import Hero from "./components/sections/Hero"
-import Features from "./components/sections/Features"
+import Showcase from "./components/sections/Showcase"
+import Extras from "./components/sections/Extras"
 import HowItWorks from "./components/sections/HowItWorks"
 import Sports from "./components/sections/Sports"
 import Faq from "./components/sections/Faq"
@@ -13,8 +14,9 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <Features />
+        <Showcase />
         <HowItWorks />
+        <Extras />
         <Sports />
         <Faq />
         <FinalCTA />
