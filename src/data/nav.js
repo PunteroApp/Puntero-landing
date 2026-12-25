@@ -1,6 +1,5 @@
 export const links = [
     {label: "Cómo se ve", href: "#app"},
-    {label: "Cómo funciona", href: "#como-funciona"},
-    {label: "Deportes", href: "#deportes"},
+    {label: "Cómo empezar", href: "#empezar"},
     {label: "FAQ", href: "#faq"},
 ]

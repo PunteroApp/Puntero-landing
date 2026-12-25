@@ -1,7 +1,11 @@
 # Landing de Puntero
 
-Página de una sola vista que explica qué es Puntero y lleva a registrarse en
-`https://app.puntero.com.ar`. Va en `https://puntero.com.ar`. React + Vite +
+Una página que explica qué es Puntero y lleva a registrarse en
+`https://app.puntero.com.ar`, con un selector de fútbol o pádel en la portada.
+`https://puntero.com.ar` abre en fútbol y `/padel/` en pádel (mismo contenido,
+otro título al compartirlo). Lo propio de cada deporte va en
+`src/data/futbol.js` y `src/data/padel.js`; lo común, **una sola vez** en
+`src/data/comun.js`. React + Vite +
 Tailwind v4. Se habla en **español rioplatense**: respuestas, comentarios,
 textos de la página y mensajes de commit.
 

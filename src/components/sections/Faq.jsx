@@ -1,13 +1,14 @@
-import { faq } from "../../data/faq"
 import Section from "../ui/Section.jsx"
 import SectionTitle from "../ui/SectionTitle.jsx"
 import { ChevronDown } from "lucide-react"
+
+import { faq } from "../../data/comun"
 
 export default function Faq () {
 
     return (
         <Section id="faq">
-            <SectionTitle kicker="FAQ" title="Preguntas frecuentes" subtitle="Lo que casi siempre nos preguntan antes de arrancar."  />
+            <SectionTitle kicker="FAQ" title="Preguntas frecuentes" />
 
             <div className="mt-12 md:mt-16 max-w-3xl mx-auto border-t border-line" >
                 {faq.map(f => {

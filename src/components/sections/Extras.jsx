@@ -1,6 +1,7 @@
 import Section from "../ui/Section"
 import SectionTitle from "../ui/SectionTitle"
-import { extras } from "../../data/extras"
+
+import { extras } from "../../data/comun"
 
 export default function Extras () {
     return (

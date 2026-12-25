@@ -8,7 +8,7 @@ import { links } from "../../data/nav"
 
 
 
-export default function Navbar() {
+export default function Navbar () {
 
     const [open, setOpen] = useState(false);
     const [pasoPortada, setPasoPortada] = useState(false);
@@ -39,7 +39,7 @@ export default function Navbar() {
             <nav>
                 <Container>
                     <div className="flex items-center justify-between h-16">
-                        <Marca />
+                        <a href="#" className="rounded-lg focus-visible:outline-2 focus-visible:outline-accent"><Marca /><span className="sr-only">, volver arriba</span></a>
                         <div className="hidden lg:flex items-center gap-8">
                             {links.map(l => {
                                 return <a className="text-sm py-1 text-ink-muted hover:text-ink transition-colors" href={l.href} key={l.href}>{l.label}</a>
