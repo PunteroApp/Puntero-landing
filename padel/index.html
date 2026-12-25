@@ -1,24 +1,42 @@
 <!doctype html>
-<html lang="es" class="motion-safe:scroll-smooth">
+<html lang="es-AR" class="motion-safe:scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Puntero — Organizá tus partidos de pádel con amigos</title>
-    <meta name="description" content="Armá el partido, compartí el link para que se anoten y armá parejas y cruces y llevá los resultados de tu grupo de pádel. Gratis." />
+    <meta name="description" content="Organizá el pádel con tus amigos: compartí el link para que se anoten, armá parejas y cruces y guardá cada resultado. Gratis." />
     <meta name="theme-color" content="#0b1120" />
     <link rel="canonical" href="https://puntero.com.ar/padel/" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Puntero" />
     <meta property="og:url" content="https://puntero.com.ar/padel/" />
     <meta property="og:title" content="Puntero — Tu pádel, organizado" />
     <meta property="og:description" content="Compartí el link, armá las parejas y que quede cada resultado." />
     <meta property="og:image" content="https://puntero.com.ar/og-padel.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Puntero: tu pádel, organizado." />
     <meta property="og:locale" content="es_AR" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Puntero",
+        "url": "https://puntero.com.ar/padel/",
+        "description": "Organizá el pádel con tus amigos: compartí el link para que se anoten, armá parejas y cruces y guardá cada resultado. Gratis.",
+        "applicationCategory": "SportsApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "es-AR",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ARS" },
+        "sameAs": ["https://www.instagram.com/puntero.app/"]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/padel.jsx"></script>
+    <div id="root" data-pagina="padel"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

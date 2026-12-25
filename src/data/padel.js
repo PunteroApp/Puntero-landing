@@ -2,12 +2,13 @@ import inicio from "../assets/capturas/padel-inicio-oscuro.webp"
 import enVivo from "../assets/capturas/padel-en-vivo-oscuro.webp"
 import anotarse from "../assets/capturas/padel-anotarse-oscuro.webp"
 import cruces from "../assets/capturas/padel-cruces-oscuro.webp"
+import carga from "../assets/capturas/padel-carga-oscuro.webp"
 import estadisticas from "../assets/capturas/padel-estadisticas-oscuro.webp"
 
 export const padel = {
     ruta: "/padel/",
-    pestana: "Puntero — Organizá tus partidos de pádel con amigos",
     nombre: "Pádel",
+    titulo: "Organizá tus partidos de pádel con amigos.",
     bajada: "Compartí un link para que se anoten, armá las parejas y los cruces, y que quede cada resultado.",
     portada: [
         { image: inicio, alt: "Inicio de un grupo de pádel: próximo partido y actividad del grupo." },
@@ -34,8 +35,8 @@ export const padel = {
             kicker: "Durante",
             title: "Cargalo en vivo",
             text: "Punto a punto, con ventaja y tie-break.",
-            image: enVivo,
-            alt: "Marcador de pádel en vivo, con games y puntos de cada pareja.",
+            image: carga,
+            alt: "Carga de un partido de pádel: un botón grande por pareja para sumar cada punto.",
         },
         {
             kicker: "Todo el año",

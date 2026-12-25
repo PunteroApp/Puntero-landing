@@ -1,10 +1,11 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.jsx'
+import { paginas } from './pages'
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <App inicial="futbol" />
-  </StrictMode>,
-)
+const root = document.getElementById('root')
+const pagina = <StrictMode>{paginas[root.dataset.pagina]}</StrictMode>
+
+// En el build el HTML ya viene escrito; en `npm run dev` llega vacío.
+if (root.hasChildNodes()) hydrateRoot(root, pagina)
+else createRoot(root).render(pagina)

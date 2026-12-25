@@ -7,9 +7,9 @@ import estadisticas from "../assets/capturas/estadisticas-oscuro.webp"
 
 export const futbol = {
     ruta: "/",
-    pestana: "Puntero — Organizá tus partidos de fútbol y pádel con amigos",
     nombre: "Fútbol",
-    bajada: "Compartí un link para que se anoten, cargá los goles en vivo y mirá cómo viene cada uno en el grupo.",
+    titulo: "Organizá tus partidos de fútbol con amigos.",
+    bajada: "El picadito, organizado: compartí un link para que se anoten, cargá los goles en vivo y mirá cómo viene cada uno.",
     portada: [
         { image: inicio, alt: "Inicio de un grupo de fútbol: próximo partido, anotados y los números del jugador." },
         { image: enVivo, alt: "Partido en vivo: marcador 2 a 1, minuto a minuto de los goles y los jugadores en la cancha." },
@@ -18,7 +18,7 @@ export const futbol = {
         {
             kicker: "Antes",
             title: "Organizá el partido",
-            text: "Compartís el link y cada uno se anota, con cuenta o sin cuenta.",
+            text: "Sea fútbol 5 o de 11, compartís el link y cada uno se anota, con cuenta o sin cuenta.",
             points: ["Lista de espera que sube sola cuando alguien se baja", "Partido fijo: se crea solo todas las semanas", "Armá los equipos por nivel, fijando a quien quieras"],
             image: anotarse,
             alt: "Link para anotarse a un partido: fecha, cancha, lugares libres y lista de anotados.",

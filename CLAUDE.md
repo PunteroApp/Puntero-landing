@@ -42,6 +42,11 @@ canchas está **oculto** en la app: la landing no lo ofrece.
 - Los textos van en `src/data/`, separados del marcado.
 - Una sola acción principal ("Empezá gratis"), repetida. Voseo.
 - Ritmo vertical con `Section` y `Container`.
+- Cada página es un HTML con `data-pagina`, registrada en `src/pages.jsx`; el
+  build la deja escrita (`scripts/prerender.mjs`). Una página nueva se suma en
+  los tres lados y en `public/sitemap.xml`.
+- `/privacidad/` (`src/data/privacidad.js`) dice qué hace la app con los datos:
+  si eso cambia en `../futbol`, se actualiza.
 
 ## Las capturas
 
