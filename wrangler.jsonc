@@ -8,6 +8,9 @@
     // Una dirección que no existe devuelve 404.html con estado 404.
     "not_found_handling": "404-page",
   },
+  // Sin este bloque, `wrangler preview` (lo que Cloudflare corre en las ramas
+  // que no son main) falla.
+  "previews": {},
   // El dominio se conecta solo en cada publicación (crea el DNS y el certificado).
   "routes": [{ "pattern": "puntero.com.ar", "custom_domain": true }],
 }
