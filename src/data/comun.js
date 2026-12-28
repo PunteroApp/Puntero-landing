@@ -8,7 +8,7 @@ export const pasos = [
 
 export const extras = [
     { icon: Star, title: "La figura", description: "Después del partido, el grupo vota quién la rompió." },
-    { icon: Trophy, title: "Torneos", description: "Liga o copa en fútbol; en parejas y a eliminación directa en pádel." },
+    { icon: Trophy, title: "Torneos", description: "Torneos de fútbol por liga o copa; de pádel en parejas, a eliminación directa." },
     { icon: Wallet, title: "La plata", description: "Cuánto pone cada uno y quién falta pagar." },
     { icon: Medal, title: "Récords", description: "Las rachas y las mejores marcas del grupo." },
     { icon: Image, title: "Tarjetas", description: "El resultado en una imagen, para pegar en WhatsApp." },
@@ -19,6 +19,7 @@ export const extras = [
 
 export const faq = [
     { question: "¿Es gratis?", answer: "Sí. Creás tu grupo, cargás los partidos y llevás las estadísticas sin pagar nada." },
+    { question: "¿Puntero arma los equipos?", answer: "Sí, en fútbol: los reparte por nivel y podés poner a mano a quien quieras y que complete el resto." },
     { question: "¿Todos necesitan cuenta?", answer: "No. El que no tiene puede anotarse desde el link escribiendo su nombre, o lo carga quien administra el grupo." },
     { question: "¿Puntero cobra la cancha?", answer: "No. Calcula cuánto pone cada uno y lleva quién pagó; la plata la transfieren entre ustedes." },
     { question: "¿Quién puede ver mi grupo?", answer: "Los grupos son privados. Un link compartido muestra solo ese partido, torneo o perfil, sin dejar entrar al grupo, y se puede cortar." },

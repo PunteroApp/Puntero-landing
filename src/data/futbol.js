@@ -9,7 +9,7 @@ export const futbol = {
     ruta: "/",
     nombre: "Fútbol",
     titulo: "Organizá tus partidos de fútbol con amigos.",
-    bajada: "El picadito, organizado: compartí un link para que se anoten, cargá los goles en vivo y mirá cómo viene cada uno.",
+    bajada: "El picadito, organizado: compartí un link para que se anoten, armá los equipos, cargá los goles en vivo y mirá cómo viene cada uno.",
     portada: [
         { image: inicio, alt: "Inicio de un grupo de fútbol: próximo partido, anotados y los números del jugador." },
         { image: enVivo, alt: "Partido en vivo: marcador 2 a 1, minuto a minuto de los goles y los jugadores en la cancha." },
@@ -17,7 +17,7 @@ export const futbol = {
     bloques: [
         {
             kicker: "Antes",
-            title: "Organizá el partido",
+            title: "Organizá el partido y armá los equipos",
             text: "Sea fútbol 5 o de 11, compartís el link y cada uno se anota, con cuenta o sin cuenta.",
             points: ["Lista de espera que sube sola cuando alguien se baja", "Partido fijo: se crea solo todas las semanas", "Armá los equipos por nivel, fijando a quien quieras"],
             image: anotarse,
